@@ -1,4 +1,5 @@
-# Logs
+pwd
+ls -a# Logs
 logs
 *.log
 npm-debug.log*
